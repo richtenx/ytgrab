@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ytgrab"
+version = "0.1.0"
+description = "Interactive command-line wrapper around yt-dlp for YouTube video and audio downloads"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []  # yt-dlp and ffmpeg are external programs (winget install yt-dlp / ffmpeg)
+
+[project.scripts]
+ytgrab = "ytgrab.cli:main"
+
+[tool.setuptools]
+packages = ["ytgrab"]
